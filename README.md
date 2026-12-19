@@ -2,6 +2,8 @@
 
 A Claude skill that checks what you're about to send on **Fiverr** or **Upwork** (messages, proposals, gig descriptions, profile text) and tells you if it can get your account warned or banned, then gives you a safe version to send instead.
 
+![The problem](images/1-problem.png)
+
 [English](#english) · [الدارجة](#الدارجة)
 
 <a name="english"></a>
@@ -22,6 +24,8 @@ It knows the difference between Fiverr and Upwork, and between before and after 
 
 It does **not** help hide contact details from the platforms. If you ask for that, it explains the risk and gives you the allowed way instead.
 
+![How it works](images/2-how-it-works.png)
+
 ## Example
 
 **You paste (Fiverr):**
@@ -33,6 +37,8 @@ It does **not** help hide contact details from the platforms. If you ask for tha
 > - "pay by PayPal": payment outside Fiverr
 >
 > **Safe version:** Sure, happy to help! Let's keep the chat here so everything stays in one place. I can do a quick Fiverr call whenever you want, and I'll send you a custom offer.
+
+![Install](images/3-install.png)
 
 ## Install
 
